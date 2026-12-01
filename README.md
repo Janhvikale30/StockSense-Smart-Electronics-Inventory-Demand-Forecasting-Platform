@@ -1,2 +1,0 @@
-# StockSense-Smart-Electronics-Inventory-Demand-Forecasting-Platform
-A full-stack inventory management system for electronics retailers. It tracks stock, sales and suppliers, predicts which products will run out of stock from recent sales, and suggests how much to reorder using supplier lead time. A React dashboard shows alerts and profit analytics, and role-based login separates admins from customers.
